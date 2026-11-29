@@ -48,3 +48,5 @@
 | November 29, 2026 | Wrote down the reasoning for the heading color system (WHY.md) | Team |
 | November 29, 2026 | Fonts: tested several paragraph fonts, chose Nunito for headings and DM Sans for paragraphs, and recorded why | Team |
 | November 29, 2026 | Polished the hero and module cards: slimmer marker-style highlight (gradient with hard color stops), smaller button text, spacing | Team |
+| November 29, 2026 | Redid the hero image and the three module images in a simpler flat style using only the site's colors | ChatGPT, directed by Team |
+| November 29, 2026 | Logged the new images in AI-USAGE.md, with a plan to hand-draw them later; renamed the image files and tightened the module card padding | Team |
