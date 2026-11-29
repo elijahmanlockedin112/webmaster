@@ -148,10 +148,10 @@ h2 {
     letter-spacing: -0.04em;
     background: linear-gradient(
         to bottom,
-        transparent 15%,
-        var(--green) 15%,
-        var(--green) 85%,
-        transparent 85%
+        transparent 25%,
+        var(--green) 25%,
+        var(--green) 75%,
+        transparent 75%
     );
     width: fit-content;
     margin: 50px auto;
