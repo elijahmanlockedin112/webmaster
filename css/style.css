@@ -210,7 +210,7 @@ h2 .colon {
     }
     .motto {
         width: 100%;
-        font-size:45px;
+        font-size:40px;
     }
     .secondarymotto {
         font-size: 19px;
@@ -261,5 +261,11 @@ h2 .colon {
         width:  60%;
         margin: 20px auto;
     }
+
+    .learn-box{
+        width: 370px;
+        margin: 10px auto;
+    }
+    
 
 }
