@@ -51,3 +51,4 @@
 | November 29, 2026 | Redid the hero image and the three module images in a simpler flat style using only the site's colors | ChatGPT, directed by Team |
 | November 29, 2026 | Logged the new images in AI-USAGE.md, with a plan to hand-draw them later; renamed the image files and tightened the module card padding | Team |
 | November 29, 2026 | Fixed the image link in AI-USAGE.md and matched the section heading's highlight to the hero's marker stripe | Team |
+| November 29, 2026 | Phone layout: module cards stack on small screens, and box-sizing makes widths include padding so the header and footer fit the screen | Team |
