@@ -22,7 +22,6 @@ header .wrapper{
     justify-content: space-between;
     align-items: center;
     padding: 20px 32px;
-    border-bottom: 1px solid #d5d8d2;
 }
 
 .logo {
@@ -60,7 +59,7 @@ main {
     text-decoration:none;
     color: var(--ink);
     letter-spacing: -0.04em;
-    font-size: 4em;
+    font-size: clamp(30px,5vw,65px);
     text-align: left;
     line-height:1.2;
     width: 100%;
@@ -112,14 +111,23 @@ main {
 }
 
 footer .wrapper{
-    border-top: 1px solid #d5d8d2;
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 32px;
 }
+.wrapper {
+    max-width: 1264px;
+    margin: 0 auto;
+    
+}
+header {
+    border-bottom: 1px solid #d5d8d2;
+}
 
-*{outline: 1px solid red;}
+footer {
+    border-top: 1px solid #d5d8d2;
+}
 
 @media (max-width: 430px){
     main {
