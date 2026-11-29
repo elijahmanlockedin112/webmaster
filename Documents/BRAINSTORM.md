@@ -61,3 +61,12 @@ Dont do overcomplicated setup or anything
 | My Progress | XP, rank, badges, certificate   |
 | Roadmap     | Module map like Duolingo        |
 | References  | Sources and AI reflection       |
+
+## Homepage, below hero brainstorm:
+
+Clean Chart Like This:
+
+|Fundamentals of AI|Practical AI Tools|Ethical AI Usage|
+|------------------|------------------|----------------|
+|Description 1|Description 2|Description 3|
+|GIF 1|GIF 2|GIF 3|
