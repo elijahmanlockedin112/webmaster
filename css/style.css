@@ -215,14 +215,14 @@ h2 .colon {
     }
 
     .cta {
-        width: 100%
+        width: 100%;
     }
 
     .headline {
         flex-direction: column;
     }
     .wrapper {
-        width: 100%
+        width: 100%;
     }
 
     .button {
@@ -246,5 +246,18 @@ h2 .colon {
         width: 100%;
         
     }
-    
+
+    .what-learn {
+        flex-direction: column;
+    }
+    h2 {
+        font-size: 37px;
+        text-align: center;
+    }
+    .headline img {
+        height: 60%;
+        width:  60%;
+        margin: 20px auto;
+    }
+
 }
