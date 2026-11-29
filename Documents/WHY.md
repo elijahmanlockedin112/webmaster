@@ -12,3 +12,4 @@
 |11/28/26|Green Background = Black Text, Purple Background = White Text|Contrast. Black on purple is too dark, and white on green is too light.|None|
 |11/28/26|Decided that the arrow in the button in the hero section should remain white, and not be green|The green arrow could confuse people to think that it is separate from the Start Learning entity.|AI used as a second opinion, it agreed (Claude Sonnet 5.5)|
 |11/28/26|Decided on full length section dividers| Because it better separated the sections, and made it clear that they were different.|None|
+|11/28/26|Decided on green highlight for the "What You Will Learn" section and purple for the subtitles, plus some padding|Padding gives some room for the text to breath, and the big highlight being green makes it a consistent pattern with the hero section|None|
