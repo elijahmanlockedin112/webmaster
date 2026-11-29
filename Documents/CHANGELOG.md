@@ -41,3 +41,6 @@
 | November 28, 2026 | First phone layout (media query): stacked the hero, resized the text and image, centered the button | Team |
 | November 29, 2026 | Started a list of CSS "hidden rules" to check when stuck (lessons-learned.md) | Team |
 | November 29, 2026 | Desktop works on any screen size: content capped and centered, headline size scales with the screen within set limits (clamp) | Team |
+| November 29, 2026 | Brainstormed more home page content (BRAINSTORM.md) | Team |
+| November 29, 2026 | Animated images for the three modules in the "What You Will Learn" section | ChatGPT, directed by Team |
+| November 29, 2026 | First draft of the "What You Will Learn" section: the three modules side by side, each with a title, one sentence and an image | Team |
