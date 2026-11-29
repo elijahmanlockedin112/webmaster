@@ -45,3 +45,6 @@
 | November 29, 2026 | Animated images for the three modules in the "What You Will Learn" section | ChatGPT, directed by Team |
 | November 29, 2026 | First draft of the "What You Will Learn" section: the three modules side by side, each with a title, one sentence and an image | Team |
 | November 29, 2026 | Made the headings consistent: green highlight with magenta punctuation (matching the hero), magenta module titles, more padding | Team |
+| November 29, 2026 | Wrote down the reasoning for the heading color system (WHY.md) | Team |
+| November 29, 2026 | Fonts: tested several paragraph fonts, chose Nunito for headings and DM Sans for paragraphs, and recorded why | Team |
+| November 29, 2026 | Polished the hero and module cards: slimmer marker-style highlight (gradient with hard color stops), smaller button text, spacing | Team |
