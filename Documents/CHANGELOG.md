@@ -37,3 +37,7 @@
 | November 28, 2026 | Tried restyling the button arrow, kept the original, and recorded the decision | Team |
 | November 28, 2026 | Added a max-width wrapper so the header, content and footer stay centered on wide screens | Team |
 | November 28, 2026 | Changed the headline back to an h1 for accessibility and replaced line-break spacing with CSS margins | Team |
+| November 28, 2026 | Made the Start Learning button only as wide as its text | Team |
+| November 28, 2026 | First phone layout (media query): stacked the hero, resized the text and image, centered the button | Team |
+| November 29, 2026 | Started a list of CSS "hidden rules" to check when stuck (lessons-learned.md) | Team |
+| November 29, 2026 | Desktop works on any screen size: content capped and centered, headline size scales with the screen within set limits (clamp) | Team |
