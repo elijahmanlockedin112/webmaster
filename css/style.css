@@ -142,7 +142,7 @@ h2 {
     margin: 50px auto;
     padding: 5px;
 }
-h2 .semicolon {
+h2 .colon {
     color: var(--brand);
 }
 .learn-box {
