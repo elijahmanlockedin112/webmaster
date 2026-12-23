@@ -23,3 +23,4 @@ Below are some ways that I believe AI can be used ethically in this project.
 |11/28/26|AI Used as a second opinion regarding a styling choice, it agreed (regarding the white arrow)|Claude Sonnet 5.5|4.|
 |11/29/26|AI Used to create assets for the "What You Will Learn" section|ChatGPT Sol 6.1|6.|
 |11/29/26|AI used in the creation/simplification of the [hero image](../assets/hero_image.webp), and all three concept images. Decision to eventually hand-draw the image, but this is good for now.|ChatGPT Sol 6.1|6.|
+|12/23/26|Used AI to assist in the prototype of the "Learn" page|Claude Opus 5.6|
